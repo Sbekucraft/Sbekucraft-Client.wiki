@@ -1,1 +1,1 @@
-### La wiki ufficiale della Sbekucraft si trova a [questo link](https://sbekucraft.github.io/Sbekucraft-2.0-Wiki)!
+### La wiki ufficiale della Sbekucraft si trova a [questo link](https://wiki.sbekucraft.it/)!
